@@ -1,4 +1,6 @@
 fastapi>=0.110
+# FastAPI's native logging uses the OpenTelemetry API available through 1.45.
+opentelemetry-api<1.46
 uvicorn[standard]>=0.29
 python-multipart>=0.0.9
 pydantic>=2.6
