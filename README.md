@@ -4,8 +4,6 @@ ShadowStop maps bus stops with poor shade and tests shelter designs using solar 
 and ray casting. It combines OpenStreetMap with street photos so transport planners can
 compare shade, buildability and indicative costs before choosing which stops to upgrade.
 
-[![Verifier tests](https://github.com/resenorlando/shadowstop/actions/workflows/tests.yml/badge.svg)](https://github.com/resenorlando/shadowstop/actions/workflows/tests.yml)
-
 ![ShadowStop's 3D viewer shows a bus shelter, its shadows, and before-and-after shade scores](docs/screenshot.png)
 
 ## Hackney Town Hall case study
