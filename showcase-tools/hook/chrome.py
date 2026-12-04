@@ -584,7 +584,8 @@ if __name__ == "__main__":
     photo = photo.crop((ox, oy, ox + MW, oy + MH))
     frame = Image.new("RGB", (W, H), BG)
     frame.paste(photo, (MX, MY))
-    out = "/tmp/claude-0/-home-user-shadowstop/f261938e-6d56-5267-8a48-f3a0497ae03e/scratchpad"
+    out = os.path.join(root, "showcase-tools", "out", "chrome")
+    os.makedirs(out, exist_ok=True)
     credit = "Mare Street by Cjc13 · CC BY-SA 3.0 · Wikimedia Commons"
     frames = [
         (2.9, {"step": "02", "who": "argon", "caption": "Argon reads the street photo: the \"shelter\" roof is clear glazing",
