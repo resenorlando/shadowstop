@@ -58,6 +58,11 @@ Costs are indicative and designs require a separate engineering review.
 - [Stage demo and fallback walkthrough](DEMO.md)
 - [Deterministic verifier](shadowstop/engine.py)
 
+## License
+
+The code is released under the [MIT License](LICENSE). Map data, imagery and
+photographs keep their own licences.
+
 Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)
 (ODbL). The Mare Street photograph in the walkthrough is by Cjc13 via Wikimedia
 Commons (CC BY-SA 3.0).
